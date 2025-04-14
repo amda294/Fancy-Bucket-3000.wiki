@@ -8,7 +8,25 @@ The Fancy Bucket 3000 is a rain collection system with volume sensing, pH sensin
 ### Code
 ### Assembly Instructions
 **Bucket and Stand Assembly**
-1. To assemble the bucket and stand _________________
+1. To assemble the bucket and stand, we started by using a compass to outline the size of the hole we wanted to cut in the lid. Using a drill, we made a hole inside of the circle we drew to make a starting point to cut the circle out. Using a jig saw, we cut the circle out of the lid.
+2. We cut a circle out of the screening that was slightly bigger than the hole cut in the lid. Using a scrap piece of cardboard as a mixing plate and a paint stick we mixed the gorilla two part epoxy. We used the paint stick to dab the epoxy on the perimeter of the circle, and placed the cut screening on the epoxy. We tapped the screen down onto the epoxy while wearing gloves, then taped the sides of the screen down to dry, as shown in the image below.
+<p align="center">
+<img width=50% src="https://github.com/natwillett/BAE-305-SP25-Lab6/blob/main/Circuit%202%20Picture.JPG">
+</p>
+<p align="center">
+  <em>Figure x: Lid and mesh cover drying after assembly</em>
+</p>
+3. Using a table saw, we cut a 16" by 16" square. Using a Miter Saw, we cut 4 16" long pieces, two 12" long pieces, and one 8" long piece from the 2-in x 4-in lumber. 
+4. Starting with the 16" long pieces, we calibrated our pocket hole guide and drilled 3 pocket holes on one side of the pieces. The same thing was done on the 12" long pieces, and 8" piece, but 6 holes total were cut. Three holes in a row, but done on both sides of the same surface.
+5. Once all pocket holes were drilled, we spread wood glue on the cut edge of the 16" pieces, on side with the pocket holes. The glue was placed down on the corner of the plywood piece, and a clamp was used to secure it in place. Using XXX inch screws, we drilled the screws into the pocket holes to fully secure the legs of the stand. 
+6. The same process was done with the 12" long pieces, but they were clamped horizontally between the legs, 1 inch down from the base of the legs. For the 8" piece, it was glued horizontally between the two 12" pieces. All of these pieces were clamped down and set to dry overnight. The following image shows the pieces together, clamped down to dry. 
+<p align="center">
+<img width=50% src="https://github.com/natwillett/BAE-305-SP25-Lab6/blob/main/Circuit%202%20Picture.JPG">
+</p>
+<p align="center">
+  <em>Figure X: Wooden stand drying after assembly</em>
+</p>
+7.XXXXXXXXXXXXXXXXXXXXX
 
 **Circuit**
 1. To construct our system, we first built a simple circuit with a ball valve and a motor controller. The circuit diagram can be seen in figure ___
