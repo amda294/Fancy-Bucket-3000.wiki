@@ -46,6 +46,9 @@ The Fancy Bucket 3000 is a rain collection system with volume sensing, pH sensin
 * Cups of water from different sources
 
 ### Testing Procedures
+Could another test engineer replicate your tests?
+All test equipment specified (model numbers) and procedures fully described
+
 **Volume Sensing**
 
 **pH Sensing**
@@ -54,5 +57,13 @@ The Fancy Bucket 3000 is a rain collection system with volume sensing, pH sensin
 
 
 ## Design Decision Discussion
+Could competent engineer build on top of your design with modifications to provide different capabilities?
+Design decisions are described completely. This is an excellent reference design for this type of system
+
 ## Testing Results Discussion
+Are the capabilities of the system described? Where would this design work? How well does it work? What are its limitations? What can it not do?
+It is clear what the system can do, cannot do, and where it works best
+
 ## Testing Results
+Were the test results described correctly? Were the proper tests performed to measure system capabilities?
+Proper tests were conducted and results clearly documented
