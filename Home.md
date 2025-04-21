@@ -54,7 +54,7 @@ The Fancy Bucket 3000 is a rain collection system with volume sensing, pH sensin
 7.XXXXXXXXXXXXXXXXXXXXX
 
 **Circuit**
-1. To construct our system, we first built a simple circuit with a ball valve and a motor controller. The circuit diagram can be seen in figure ___
+1. To construct our system, we first built a simple circuit with a ball valve and a motor controller. The circuit diagram can be seen in figure ___. One thing that we did not originally consider when we ordered the ball valve was that it required at least 9 Volts of power to function properly. Our Redboard could only provide 5 Volts and the battery pack that came with our Sparkfun Inventor Kit could only provide 6 Volts (1.5 Volts per battery). Thus, we had to ________________.
 2. Next, we added a pH sensor. The circuit diagram with the pH sensor included can be seen in figure ___.
 3. Finally, we incorporated an ultrasonic sensor. The circuit diagram for the ultrasonic sensor can be seen in figure _____. A picture of our final build can be seen in figure ________.
 
@@ -82,11 +82,14 @@ All test equipment specified (model numbers) and procedures fully described
 Could competent engineer build on top of your design with modifications to provide different capabilities?
 Design decisions are described completely. This is an excellent reference design for this type of system
 
+One of the first design decisions we made was to put a lid on our bucket with a large hole cutout with a mesh covering. This prevents leaves from getting in the bucket and allows water to enter. The border of the cutout is where the ultrasonic sensor rests. This prevents it from being rained on from above; however, the sensor would still be at risk of water damage if the bucket overfills. There is definitely room to improve this design. For example, someone could add a cover that automatically closes the bucket when it gets full. This would eliminate any risk of water damage. We would have probably included this in our design if we were not limited on time.
+
+Another design decision we made was to use a ball valve as the connection between the water storage and water distribution. We mainly decided to use a ball valve because we were afraid that a solenoid valve would be unable to open with the amount of pressure at the bottom of our bucket. We also considered rigging up an automatic opening with a servo or stepper motor; however, we decided that neither motor would have the power to open against the pressure of the water. The ball valve we used was also fairly simple to implement __________.
+
 1. Electrical box surrounding the Redboard was 3D printed to be waterproof. We left slits in the top and bottom of the box for wires to be able to escape
 2. Cut a hole in the bottom of the bucket because ____
 3. Decided to use a ball valve because_____. We could've used a solenoid valve or a servo but ____
-4. We put a lid on our bucket with mesh since _______.
-5. We decided to use an electrical pH sensor because ____. We were originally going to use a camera to 
+4. We decided to use an electrical pH sensor because ____. We were originally going to use a camera to 
 
 ## Testing Results Discussion
 Are the capabilities of the system described? Where would this design work? How well does it work? What are its limitations? What can it not do?
