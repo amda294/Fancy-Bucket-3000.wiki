@@ -60,6 +60,9 @@ The Fancy Bucket 3000 is a rain collection system with volume sensing, pH sensin
 
 **Software and GUI**
 1. 
+
+
+
 ## Testing Description
 ### Test Equipment
 * Cups of water from different sources
@@ -78,6 +81,12 @@ All test equipment specified (model numbers) and procedures fully described
 ## Design Decision Discussion
 Could competent engineer build on top of your design with modifications to provide different capabilities?
 Design decisions are described completely. This is an excellent reference design for this type of system
+
+1. Electrical box surrounding the Redboard was 3D printed to be waterproof. We left slits in the top and bottom of the box for wires to be able to escape
+2. Cut a hole in the bottom of the bucket because ____
+3. Decided to use a ball valve because_____. We could've used a solenoid valve or a servo but ____
+4. We put a lid on our bucket with mesh since _______.
+5. We decided to use an electrical pH sensor because ____. We were originally going to use a camera to 
 
 ## Testing Results Discussion
 Are the capabilities of the system described? Where would this design work? How well does it work? What are its limitations? What can it not do?
